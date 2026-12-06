@@ -1,0 +1,1955 @@
+{
+ "description": "国内域名显式名单：DNS 层全部走国内解析；direct=false 的 4 项只进 DNS 层、不进流量直连层（与 Netflix/Google 分组冲突）",
+ "entries": [
+  {
+   "type": "suffix",
+   "value": "globalsign.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "cmpassport.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "wosms.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "10099.com.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "microdone.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "12315.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "gov.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "govapp.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "12306.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "10086.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "10010.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "189.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "chinamobile.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "chinaunicom.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "chinatelecom.com.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "alipay.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "alipayobjects.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "alipayhk.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "antgroup.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "antfin.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "antfinancial.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "antpay.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "tenpay.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "wechatpay.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "unionpay.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "unionpaysecure.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "95516.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "pingan.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "pingan.com.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "cmbchina.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "cmbimg.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "icbc.com.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "ccb.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "ccblife.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "boc.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "abchina.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "psbc.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "bankcomm.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "spdb.com.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "cib.com.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "cebbank.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "cmbwinglungbank.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "cmbc.com.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "cgbchina.com.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "hxb.com.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "bankofshanghai.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "shrcb.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "gzcb.com.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "nbcb.com.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "njcb.com.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "cqrcb.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "brcb.com.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "czbank.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "hkbchina.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "bocd.com.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "bocsh.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "srcb.com.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "gdb.com.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "aliapp.org",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "alicdn.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "aliyun.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "aliyuncs.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "alidns.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "alibabacloud.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "alibaba.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "alibaba-inc.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "taobao.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "tmall.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "tmall.hk",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "tb.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "1688.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "xiami.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "uc.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "ucweb.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "quark.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "effirst.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "cainiao.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "goofish.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "ele.me",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "amap.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "autonavi.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "dingtalk.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "dingtalkapps.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "dingtalkusercontent.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "youku.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "ykimg.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "soku.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "qq.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "tencent.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "wechat.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "servicewechat.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "qpic.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "qlogo.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "url.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "weixinbridge.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "gtimg.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "gtimg.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "gtimg.net",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "idqqimg.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "qqmail.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "foxmail.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "weiyun.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "myapp.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "qcloud.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "myqcloud.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "tencentcloud.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "ctobsnssdk.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "douyin.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "douyinpic.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "iesdouyin.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "snssdk.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "amemv.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "byteimg.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "ibytedtos.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "volccdn.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "ixigua.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "kuaishouzt.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "adkwai.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "adukwai.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "ubixioe.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "beizi.biz",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "1rtb.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "1rtb.net",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "ugdtimg.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "adwangmai.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "alimama.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "mmstat.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "tanx.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "tongdun.net",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "tongduncdn.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "ishumei.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "riskradar.net",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "geetest.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "dingxiangyun.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "dingxiangyun.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "trustdevice.net",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "jiguang.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "jpush.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "jpush.io",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "umeng.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "umengcloud.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "rongcloud.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "rongcloud.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "rong360.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "xiaohongshu.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "xiaohongshu.net",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "xhscdn.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "mi.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "miui.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "xiaomi.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "xiaomicp.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "miot-spec.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "midea.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "midea.com.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "smartmidea.net",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "haier.net",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "haier.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "hisense.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "tcl.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "yeelight.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "aqara.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "tuya.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "tuyaus.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "linksys.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "linksyssmartwifi.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "router.asus.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "jd.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "jd.hk",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "pinduoduo.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "suning.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "bilibili.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "bilivideo.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "iqiyi.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "weibo.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "mcdn.bilivideo.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "126.net",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "kuwo.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "srv.nintendo.net",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "cdn.nintendo.net",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "battle.net",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "battlenet.com.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "wotgame.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "wggames.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "wowsgame.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "wargaming.net",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "square-enix.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "finalfantasyxiv.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "ffxiv.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "ff14.sdo.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "blzstatic.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "jegotrip.com.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "icitymobile.mobi",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "nflxvideo.net",
+   "direct": false
+  },
+  {
+   "type": "suffix",
+   "value": "media.dssott.com",
+   "direct": false
+  },
+  {
+   "type": "suffix",
+   "value": "sandai.net",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "n0808.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "pub.3gppnetwork.org",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "baidu.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "baidu.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "bdstatic.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "bdimg.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "bcebos.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "baidubce.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "hao123.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "163.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "126.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "netease.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "127.net",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "yeah.net",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "youdao.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "ydstatic.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "lofter.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "kaola.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "toutiao.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "toutiaoimg.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "pstatp.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "bytedance.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "huoshan.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "volcengine.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "volces.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "feishu.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "kuaishou.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "kuaishou.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "gifshow.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "kwimgs.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "acfun.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "aixifan.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "meituan.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "meituan.net",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "dianping.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "sankuai.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "maoyan.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "hellobike.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "didichuxing.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "didiglobal.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "xiaojukeji.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "ctrip.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "qunar.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "qunarzz.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "elong.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "ly.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "fliggy.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "tuniu.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "mafengwo.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "variflight.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "360buyimg.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "jdcloud.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "jdpay.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "vip.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "vipshop.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "dewu.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "poizon.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "smzdm.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "mogujie.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "qiyi.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "iqiyipic.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "mgtv.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "hunantv.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "cctv.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "cntv.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "douyu.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "huya.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "yy.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "yystatic.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "kugou.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "kgimg.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "migu.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "zhihu.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "zhimg.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "douban.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "doubanio.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "jianshu.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "csdn.net",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "cnblogs.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "juejin.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "segmentfault.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "oschina.net",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "gitee.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "hupu.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "sina.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "sina.com.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "sinaimg.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "sohu.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "sohucs.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "ifeng.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "thepaper.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "people.com.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "xinhuanet.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "chinanews.com.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "huanqiu.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "36kr.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "ithome.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "huawei.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "huaweicloud.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "huaweicloud.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "vmall.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "honor.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "hihonor.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "oppo.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "vivo.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "vivo.com.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "oneplus.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "lenovo.com.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "zte.com.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "meizu.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "dji.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "nubia.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "ecitic.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "citicbank.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "bankofbeijing.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "picc.com.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "picc.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "cpic.com.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "china-life.com.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "eastmoney.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "10jqka.com.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "xueqiu.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "sf-express.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "zto.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "yto.net.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "sto.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "yundaex.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "ems.com.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "chinapost.com.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "jtexpress.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "deppon.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "ke.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "lianjia.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "58.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "anjuke.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "zhipin.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "liepin.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "zhaopin.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "51job.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "ganji.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "qiniu.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "qiniucdn.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "upyun.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "ucloud.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "ksyun.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "npmmirror.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "coding.net",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "jianguoyun.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "360.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "360.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "qihoo.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "sogou.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "so.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "wps.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "kingsoft.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "xunlei.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "weather.com.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "moji.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "deepseek.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "moonshot.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "bigmodel.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "zhipuai.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "chatglm.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "baichuan-ai.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "stepfun.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "minimaxi.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "iflytek.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "xfyun.cn",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "mihoyo.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "hypergryph.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "wanmei.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "steamchina.com",
+   "direct": true
+  },
+  {
+   "type": "suffix",
+   "value": "wegame.com.cn",
+   "direct": true
+  },
+  {
+   "type": "full",
+   "value": "id6.me",
+   "direct": true
+  },
+  {
+   "type": "full",
+   "value": "opencloud.wostore.cn",
+   "direct": true
+  },
+  {
+   "type": "full",
+   "value": "id.mail.wo.cn",
+   "direct": true
+  },
+  {
+   "type": "full",
+   "value": "mdn.open.wo.cn",
+   "direct": true
+  },
+  {
+   "type": "full",
+   "value": "hmrz.wo.cn",
+   "direct": true
+  },
+  {
+   "type": "full",
+   "value": "static.lm-a.zblb.uc123.com",
+   "direct": true
+  },
+  {
+   "type": "full",
+   "value": "heartbeat.belkin.com",
+   "direct": true
+  },
+  {
+   "type": "full",
+   "value": "musicapi.taihe.com",
+   "direct": true
+  },
+  {
+   "type": "full",
+   "value": "music.taihe.com",
+   "direct": true
+  },
+  {
+   "type": "full",
+   "value": "api-jooxtt.sanook.com",
+   "direct": true
+  },
+  {
+   "type": "full",
+   "value": "api.joox.com",
+   "direct": true
+  },
+  {
+   "type": "full",
+   "value": "joox.com",
+   "direct": true
+  },
+  {
+   "type": "full",
+   "value": "xnotify.xboxlive.com",
+   "direct": true
+  },
+  {
+   "type": "full",
+   "value": "ff.dorado.sdo.com",
+   "direct": true
+  },
+  {
+   "type": "full",
+   "value": "app.yinxiang.com",
+   "direct": true
+  },
+  {
+   "type": "full",
+   "value": "proxy.golang.org",
+   "direct": false
+  },
+  {
+   "type": "full",
+   "value": "lens.l.google.com",
+   "direct": false
+  },
+  {
+   "type": "full",
+   "value": "na.b.g-tun.com",
+   "direct": true
+  },
+  {
+   "type": "full",
+   "value": "shark007.net",
+   "direct": true
+  },
+  {
+   "type": "regex",
+   "value": "^xbox\\.[^.]+\\.[^.]+\\.microsoft\\.com$",
+   "direct": true
+  },
+  {
+   "type": "regex",
+   "value": "^xbox\\.[^.]+\\.microsoft\\.com$",
+   "direct": true
+  },
+  {
+   "type": "regex",
+   "value": "^[^.]+\\.[^.]+\\.xboxlive\\.com$",
+   "direct": true
+  }
+ ]
+}
