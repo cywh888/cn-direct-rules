@@ -1,0 +1,47 @@
+# 每周核实（只报不删）——2026-12-09 Chen 批准启用
+# 每周一 09:00（北京时间）跑一次：
+#  1. 名单逐条对最新 geosite-cn（v2fly 上游）：哪些已被覆盖、哪些仍未覆盖
+#  2. 逐条查解析（Cloudflare + Google 双 DoH 交叉验证）：哪些已 NXDOMAIN
+#  3. 只写报告到 reports/verify-YYYY-MM-DD.json；有新增发现才开一个 issue 列清单
+#  4. 绝不改 source/domains.json，绝不自动删名单；删不删由 Chen 看完 issue 再定
+name: verify-weekly
+on:
+  schedule:
+    - cron: "0 1 * * 1" # 每周一 09:00 CST
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Fetch the geosite-cn sing-box actually eats
+        run: |
+          ver=$(curl -s https://api.github.com/repos/SagerNet/sing-box/releases/latest | grep -oP '"tag_name": "v\K[^"]+')
+          curl -sL "https://github.com/SagerNet/sing-box/releases/download/v${ver}/sing-box-${ver}-linux-amd64.tar.gz" | tar xz
+          curl -sL -o geosite-cn.srs https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-cn.srs
+          ./sing-box-*/sing-box rule-set decompile geosite-cn.srs -o geosite-cn.json
+      - name: Verify against geosite-cn and DNS
+        run: python3 scripts/verify-weekly.py
+      - name: Commit report
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add reports/
+          git diff --cached --quiet || { git commit -m "verify: weekly report"; git push; }
+      - name: Open issue when there are new findings
+        if: hashFiles('issue-body.md') != ''
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          title="每周核实：新增发现"
+          if gh issue list --state open --search "in:title $title" --json number --jq -e '.[0].number' >/dev/null 2>&1; then
+            num=$(gh issue list --state open --search "in:title $title" --json number --jq -r '.[0].number')
+            gh issue comment "$num" --body-file issue-body.md
+          else
+            gh issue create --title "$title" --body-file issue-body.md
+          fi
