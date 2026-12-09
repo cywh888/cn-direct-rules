@@ -1,14 +1,41 @@
 #!/bin/sh
 # honk 没有远程规则集功能，靠这个脚本拉新版 + 重启生效。
-# 用法：把 REPO 改成你的仓库，放到路由器上，cron 每天跑一次，例如：
-#   17 4 * * * /bin/sh /etc/honk/update-rules.sh
-# 前提：主配置里已 include 这两个文件所在目录（include 只能引入口配置目录下的本地文件）。
+# 前提：主配置 /etc/honk/config.dae 最前面已加 include { config.d/*.dae }
+# 注意：include 只认 .dae 后缀、且被引文件必须是完整的段（dns{}/routing{}），
+# 所以脚本下载裸规则行后要套上段外壳再落盘，权限 600。
+# cron 示例（/etc/crontabs/root）：17 4 * * * /bin/sh /etc/honk/update-rules.sh
 set -e
-REPO="YOURNAME/cn-direct-rules"
-DIR="/etc/honk/config.d"   # 改成你 include 的目录
+BASE="https://raw.githubusercontent.com/cywh888/cn-direct-rules/main/dist/honk"
+DIR="/etc/honk/config.d"
 mkdir -p "$DIR"
-for f in honk-qname-local.dae.txt honk-domain-direct.dae.txt; do
-  curl -fsSL "https://raw.githubusercontent.com/$REPO/main/dist/honk/$f" -o "$DIR/$f.tmp"
-  mv "$DIR/$f.tmp" "$DIR/$f"
-done
-/etc/init.d/honk restart
+changed=0
+
+fetch() {
+  curl -fsSL "$1" || wget -qO - "$1"
+}
+
+wrap() {
+  # $1=远程文件名 $2=本地 .dae $3=段头 $4=段尾
+  tmp="$2.tmp"
+  {
+    printf '%s\n' "$3"
+    fetch "$BASE/$1"
+    printf '%s\n' "$4"
+  } > "$tmp"
+  chmod 600 "$tmp"
+  if ! cmp -s "$tmp" "$2" 2>/dev/null; then
+    mv "$tmp" "$2"
+    changed=1
+  else
+    rm -f "$tmp"
+  fi
+}
+
+wrap honk-qname-local.dae.txt "$DIR/cn-dns.dae" 'dns {
+routing {
+request {' '} } }'
+
+wrap honk-domain-direct.dae.txt "$DIR/cn-route.dae" 'routing {' '}'
+
+[ "$changed" = 1 ] && /etc/init.d/honk restart
+exit 0
