@@ -15,9 +15,20 @@ jobs:
       - name: Build all formats
         run: python3 scripts/build.py
       - name: Compile sing-box .srs
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          ver=$(curl -s https://api.github.com/repos/SagerNet/sing-box/releases/latest | grep -oP '"tag_name": "v\K[^"]+')
-          curl -sL "https://github.com/SagerNet/sing-box/releases/download/v${ver}/sing-box-${ver}-linux-amd64.tar.gz" | tar xz
+          set -euo pipefail
+          ver=""
+          for i in 1 2 3; do
+            ver=$(curl -fsSL -H "Authorization: Bearer $GH_TOKEN" https://api.github.com/repos/SagerNet/sing-box/releases/latest | grep -oP '"tag_name": "v\K[^"]+' || true)
+            [ -n "$ver" ] && break
+            echo "version lookup failed (attempt $i), retrying..."
+            sleep 5
+          done
+          if [ -z "$ver" ]; then echo "::error::could not resolve latest sing-box version"; exit 1; fi
+          echo "sing-box version: $ver"
+          curl -fsSL --retry 3 --retry-delay 5 "https://github.com/SagerNet/sing-box/releases/download/v${ver}/sing-box-${ver}-linux-amd64.tar.gz" | tar xz
           ./sing-box-*/sing-box rule-set compile -o dist/sing-box/cn-dns.srs dist/sing-box/cn-dns.json
           ./sing-box-*/sing-box rule-set compile -o dist/sing-box/cn-direct.srs dist/sing-box/cn-direct.json
       - name: Commit dist
