@@ -39,7 +39,7 @@ wrap honk-domain-direct.dae.txt "$DIR/cn-route.dae" 'routing {' '}'
 
 # 只在 honk 正在运行时才重启生效；honk 手动停用、别家核心在跑时，
 # 无条件 restart 会把 honk 在凌晨拉起来与现行核心抢透明代理。
-if [ "$changed" = 1 ] && pidof honk >/dev/null 2>&1; then
+if [ "$changed" = 1 ] && pidof honk honk-core >/dev/null 2>&1; then
   /etc/init.d/honk restart
 fi
 exit 0
