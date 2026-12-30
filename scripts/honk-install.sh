@@ -20,7 +20,7 @@ grep -Eq '^[[:space:]]*config\.d/\*\.dae' $HONK_DIR/config.dae || { printf 'incl
 sh $HONK_DIR/honk-update.sh
 
 # 5. 刚加 include 时补一次重启，确保规则被加载（首次可能共重启两次，正常）
-[ "$ADDED" = 1 ] && /etc/init.d/honk restart
+[ "$ADDED" = 1 ] && pidof honk >/dev/null 2>&1 && /etc/init.d/honk restart
 
 # 6. cron 每天 04:17（已有则跳过）
 grep -q 'honk-update' /etc/crontabs/root 2>/dev/null || echo '17 4 * * * /bin/sh /etc/honk/honk-update.sh' >> /etc/crontabs/root
